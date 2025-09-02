@@ -1,0 +1,12 @@
+﻿@page "/"
+@model LoginNaApi2.Pages.IndexModel
+@{
+    Layout = null;
+}
+
+<h3>@Model.Msg</h3>
+<form method="post">
+    <div>Email: <input asp-for="Email" /></div>
+    <div>Senha: <input asp-for="Senha" type="password" /></div>
+    <button type="submit">Login</button>
+</form>
